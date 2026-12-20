@@ -11,7 +11,7 @@ export default {
         santa_icon: "url(assets/images/icon/santa-icon.png)",
       },
       fontFamily: {
-        Christmas: ["MountainsofChristmas-Bold", "Cursive"],
+        Christmas: ["Christmas", "cursive"],
       },
     },
   },

@@ -21,7 +21,7 @@
 
 ## 🚀 Live Demo <a name="live-demo"></a>
 
-- [Live Demo Link](https://christmas-game-2025.netlify.app/)
+- [Live Demo Link](https://santa-memory-game.vercel.app/)
 
 ## Features
 
@@ -48,13 +48,13 @@
 
 ## Screenshot
 
-![Login page](https://github.com/BishoyLabib7/Santa-Memory-Game/blob/main/src/assets/Screenshot/login.jpg)
+![Login page](https://github.com/BishoyLabib7/Santa-Memory-Game/raw/main/src/assets/Screenshot/login.jpg)
 
-![Game board](https://github.com/BishoyLabib7/Santa-Memory-Game/blob/main/src/assets/Screenshot/Game_board.png)
+![Game board](https://github.com/BishoyLabib7/Santa-Memory-Game/raw/main/src/assets/Screenshot/Game_board.png)
 
-![Game over](https://github.com/BishoyLabib7/Santa-Memory-Game/blob/main/src/assets/Screenshot/Game_Over.png)
+![Game over](https://github.com/BishoyLabib7/Santa-Memory-Game/raw/main/src/assets/Screenshot/Game_Over.png)
 
-![Win](https://github.com/BishoyLabib7/Santa-Memory-Game/blob/main/src/assets/Screenshot/Win.png)
+![Win](https://github.com/BishoyLabib7/Santa-Memory-Game/raw/main/src/assets/Screenshot/Win.png)
 
 ## Usage
 
