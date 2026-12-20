@@ -10,6 +10,16 @@
     src: url(/assets/font/MountainsofChristmas-Bold.ttf) format(".ttf");
   }
 }
+/* Use the visible viewport on mobile (browser bars excluded) when supported. */
+.app-screen {
+  height: 100vh;
+  height: 100dvh;
+}
+.app-main {
+  height: 95vh;
+  height: 95dvh;
+}
+
 .loader {
   width: 45px;
   aspect-ratio: 0.75;

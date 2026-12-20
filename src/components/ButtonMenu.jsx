@@ -11,7 +11,7 @@ const ButtonMenu = () => {
     <div className="flex flex-row items-start justify-center mb-[-38rem] w-[25rem] sm:w-[30rem]">
       <div className="flex justify-center items-center gap-3 bg-button-background bg-center bg-contain bg-no-repeat w-full h-[5rem]">
         <img src={ClockBtn} alt="" className="h-6 lg:h-10" />
-        <p className=" text-white md:text-lg font-bold">{timeLeft} secs</p>
+        <p className=" text-white md:text-lg font-bold">{timeLeft} sec</p>
       </div>
 
       <div className="flex justify-center items-center gap-3 bg-button-background bg-center bg-contain bg-no-repeat w-full h-[5rem]">

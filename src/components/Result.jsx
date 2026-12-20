@@ -24,21 +24,21 @@ const Result = () => {
   if (!gameOver && !gameWon) return null;
 
   return (
-    <div className=" absolute inset-0 flex flex-col items-center justify-center bg-black/80 z-40 rounded-xl">
-      <div className=" text-orange-300 mb-5">
+    <div className=" absolute inset-0 flex flex-col items-center [justify-content:safe_center] overflow-y-auto px-4 py-4 bg-black/80 z-40 rounded-xl">
+      <div className=" text-orange-300 mb-5 text-center">
         {gameOver ? (
           <div className="flex flex-col items-center">
             <p className="text-5xl md:text-7xl font-bold">Game Over</p>
-            <img src={loseIcon} alt="" className=" h-56" />
+            <img src={loseIcon} alt="" className=" h-56 max-h-[25vh]" />
           </div>
         ) : (
           <>
             {gameWon ? (
               <div className="flex flex-col justify-center items-center">
-                <img src={christmas} alt="" className=" h-40" />
+                <img src={christmas} alt="" className=" h-40 max-h-[16vh]" />
                 <audio ref={ref} src={hoho} autoPlay></audio>
                 <p className="text-5xl md:text-7xl font-Christmas">You Win</p>
-                <img src={winIcon} alt="" className=" h-56" />
+                <img src={winIcon} alt="" className=" h-56 max-h-[22vh]" />
               </div>
             ) : (
               ""
@@ -46,14 +46,14 @@ const Result = () => {
           </>
         )}
       </div>
-      <div className=" flex items-center gap-3 mt-10">
+      <div className=" flex items-center gap-3 mt-[min(2.5rem,4vh)]">
         <img src={Score} alt="score" className=" w-10 h-10" />
-        <p className=" text-4xl uppercase font-bold text-white font-Christmas">
+        <p className=" text-3xl sm:text-4xl uppercase font-bold text-white font-Christmas">
           Score : <span className="text-green-500 text-5xl"> {score} </span>{" "}
         </p>
       </div>
 
-      <div className=" mt-10 flex justify-center items-center gap-3 bg-button-background bg-center bg-contain bg-no-repeat w-full h-[6rem]">
+      <div className=" mt-[min(2.5rem,4vh)] shrink-0 flex justify-center items-center gap-3 bg-button-background bg-center bg-contain bg-no-repeat w-full h-[6rem]">
         <button onClick={restartGame} className="flex items-center gap-3">
           <img src={RestartBtn} alt="" className=" w-8 h-8" />
           <p className=" text-white md:text-lg font-bold">Replay</p>
@@ -62,8 +62,8 @@ const Result = () => {
       {gameWon && (
         <>
           <Confetti
-            width={2000}
-            height={1000}
+            width={Math.max(window.innerWidth, 2000)}
+            height={Math.max(window.innerHeight, 1000)}
             tweenDuration={5000}
             numberOfPieces={200}
             gravity={0.01}
