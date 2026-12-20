@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://christmas-game-2025.netlify.app/sitemap.xml

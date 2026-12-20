@@ -2,16 +2,115 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <title>Santa Memory Game – Free Christmas Card Matching Game</title>
+    <meta
+      name="description"
+      content="Play the Santa Memory Game, a free Christmas card matching game. Flip the cards, match Santa, reindeer, snowman and gift pairs before the 45-second timer ends, and beat your score."
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#b91c1c" />
+    <link rel="canonical" href="https://christmas-game-2025.netlify.app/" />
     <link
       rel="icon"
-      type="image/svg+xml"
+      type="image/png"
       href="/src/assets/images/icons/santa-icon.png"
     />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Santa Game 🎅🏼</title>
+
+    <!-- Social sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://christmas-game-2025.netlify.app/" />
+    <meta
+      property="og:title"
+      content="Santa Memory Game – Free Christmas Card Matching Game"
+    />
+    <meta
+      property="og:description"
+      content="Flip the cards and match the Christmas pairs before time runs out. A free festive memory game for kids and adults."
+    />
+    <meta name="twitter:card" content="summary" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Santa Memory Game",
+        "url": "https://christmas-game-2025.netlify.app/",
+        "description": "A free Christmas card matching memory game played in the browser.",
+        "genre": "Memory game",
+        "gamePlatform": "Web browser",
+        "applicationCategory": "Game",
+        "operatingSystem": "Any",
+        "author": { "@type": "Person", "name": "Bishoy" }
+      }
+    </script>
+
+    <style>
+      /* Shown only until React mounts (it replaces #root's content). */
+      .seo-intro {
+        min-height: 100vh;
+        min-height: 100dvh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 1.5rem;
+        background: #f87171;
+        color: #fff;
+        font-family: system-ui, sans-serif;
+        text-align: center;
+      }
+      .seo-intro h1 { font-size: 2rem; margin: 0 0 1rem; }
+      .seo-intro h2 { font-size: 1.25rem; margin: 1.25rem 0 0.5rem; }
+      .seo-intro p, .seo-intro li { max-width: 40rem; line-height: 1.5; }
+      .seo-intro ul { padding: 0; list-style: none; margin: 0; }
+      .seo-intro a { color: #fff; }
+      .seo-intro nav a { margin: 0 0.5rem; }
+    </style>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="seo-intro">
+        <header>
+          <h1>Santa Memory Game – Christmas Card Matching Game</h1>
+          <nav aria-label="Page sections">
+            <a href="/">Play</a>
+            <a href="/#how-to-play">How to play</a>
+            <a href="/#features">Features</a>
+            <a href="/#about">About</a>
+          </nav>
+        </header>
+        <main>
+          <section id="how-to-play">
+            <h2>How to Play the Santa Memory Game</h2>
+            <ul>
+              <li>Enter your name and press Start to shuffle the Christmas cards.</li>
+              <li>Memorise the cards before they flip face down after 3 seconds.</li>
+              <li>Flip two cards at a time to find matching Christmas pairs.</li>
+              <li>Match all 8 pairs before the 45-second timer runs out to win.</li>
+            </ul>
+          </section>
+          <section id="features">
+            <h2>Game Features</h2>
+            <ul>
+              <li>16 festive cards: Santa, reindeer, snowman, tree, bell, gift box and more.</li>
+              <li>Countdown timer and score based on matched pairs and time left.</li>
+              <li>Christmas music, confetti on win and one-click replay.</li>
+            </ul>
+          </section>
+          <section id="about">
+            <h2>About the Game</h2>
+            <p>
+              A free browser memory game to spread holiday cheer and train your
+              focus. <a href="/">Start playing the Santa Memory Game</a>.
+            </p>
+          </section>
+        </main>
+      </div>
+    </div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

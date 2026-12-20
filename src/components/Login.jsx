@@ -2,7 +2,7 @@ import { useContext, useState } from "react";
 import { GameContext } from "../context/GameContextProvider";
 
 const inputStyle =
-  "rounded-full border border-red-200 px-5 py-3 text-xl transition-all duration-300 focus:outline-none focus:ring focus:ring-red-300  md:px-6 md:py-3 w-[20rem] h-[5rem] lg:w-[30rem] lg:h-[5rem]";
+  "rounded-full border border-red-200 px-5 py-3 text-xl transition-all duration-300 focus:outline-none focus:ring focus:ring-red-300  md:px-6 md:py-3 w-[20rem] max-w-[85vw] h-[5rem] lg:w-[30rem] lg:h-[5rem]";
 
 function Login() {
   const { setUserName, setState } = useContext(GameContext);
@@ -19,7 +19,7 @@ function Login() {
     setState((b) => !b);
   }
   return (
-    <div className="px-4 py-6 z-40 rounded-xl inset-0 lg:w-[50rem] lg:h-[10rem] w-[20rem] h-[20rem] flex justify-center items-center">
+    <div className="px-4 py-6 z-40 rounded-xl inset-0 lg:w-[50rem] lg:h-[10rem] w-[20rem] max-w-full h-[20rem] flex justify-center items-center">
       <form className="mb-5 flex gap-5 lg:flex-row justify-center items-center flex-col">
         {/* <label className="text-stone-600 text-5xl font-mono">Name:</label> */}
         <input
