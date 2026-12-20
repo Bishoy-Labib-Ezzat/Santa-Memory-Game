@@ -27,6 +27,7 @@ const GameContextProvider = ({ children }) => {
   const [restart, setRestart] = useState("");
   const [start, setState] = useState(false);
 
+  // Prepare/shuffle the cards when the provider mounts and on every replay
   useEffect(() => {
     //christmas icons array
     const christmasIcons = [
@@ -51,32 +52,36 @@ const GameContextProvider = ({ children }) => {
     }));
 
     setCards(cardItems);
+  }, [restart]);
 
-    // hide all icons after 3 seconds
-    if (start) {
-      setTimeout(() => {
-        setShowIcons(false);
-      }, 3000);
-    }
-    // Timer logic to count down the remaining time
-    if (start) {
-      timerRef.current = setInterval(() => {
-        setTimeLeft((prev) => {
-          if (prev <= 1) {
-            clearInterval(timerRef.current);
-            if (!gameWon) setGameOver(true); // Time up, game over
-            return 0;
-          }
-          return prev - 1;
-        });
-      }, 1000);
-    }
+  // Preview phase: show all icons for 3 seconds, then close the cards
+  useEffect(() => {
+    if (!start) return;
 
-    if (gameWon) clearInterval(timerRef.current);
+    setShowIcons(true);
+    const hideTimer = setTimeout(() => setShowIcons(false), 3000);
 
-    // Clear interval on component unmount
+    return () => clearTimeout(hideTimer);
+  }, [start, restart]);
+
+  // Timer logic: only count down once the cards are closed (preview finished)
+  useEffect(() => {
+    if (!start || showIcons || gameWon || gameOver) return;
+
+    timerRef.current = setInterval(() => {
+      setTimeLeft((prev) => {
+        if (prev <= 1) {
+          clearInterval(timerRef.current);
+          setGameOver(true); // Time up, game over
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+
+    // Clear interval on unmount or when the game state changes
     return () => clearInterval(timerRef.current);
-  }, [gameWon, restart, start]);
+  }, [start, showIcons, gameWon, gameOver, restart]);
 
   // Function to handle card flips
   const flipCard = (index) => {
