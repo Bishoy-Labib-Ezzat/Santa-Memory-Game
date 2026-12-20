@@ -7,7 +7,14 @@
     font-style: normal;
     font-weight: 400;
     font-display: swap;
-    src: url(/assets/font/MountainsofChristmas-Bold.ttf) format(".ttf");
+    src: url("./assets/font/MountainsofChristmas-Regular.ttf") format("truetype");
+  }
+  @font-face {
+    font-family: "Christmas";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url("./assets/font/MountainsofChristmas-Bold.ttf") format("truetype");
   }
 }
 /* Use the visible viewport on mobile (browser bars excluded) when supported. */
